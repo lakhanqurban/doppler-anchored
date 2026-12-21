@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="730" viewBox="0 0 1200 730" role="img" aria-labelledby="title description">
+  <title id="title">Doppler-Anchored selected results</title>
+  <desc id="description">Four panels summarize radar motion agreement, radar coverage, clean holdout alerts, and a point-removal pilot.</desc>
+  <rect width="1200" height="730" fill="#f3f6fb"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#172033">
+    <text x="40" y="46" font-size="28" font-weight="700">LiDAR-Radar Integrity Study: Selected Results</text>
+    <text x="40" y="75" font-size="15" fill="#526176">Measured on nuScenes mini and a separate nuScenes Part 1 official-validation pilot</text>
+
+    <rect x="32" y="100" width="556" height="264" rx="14" fill="#ffffff" stroke="#dbe3ee"/>
+    <text x="58" y="137" font-size="19" font-weight="700">Doppler-motion agreement</text>
+    <text x="58" y="162" font-size="13" fill="#526176">6,846 associated moving object-scans; median absolute residual</text>
+    <text x="58" y="214" font-size="14">Radar Doppler</text>
+    <rect x="198" y="194" width="13.6" height="28" rx="5" fill="#0f766e"/>
+    <text x="227" y="214" font-size="15" font-weight="700">0.294 m/s</text>
+    <text x="58" y="264" font-size="14">Zero-velocity baseline</text>
+    <rect x="198" y="244" width="304" height="28" rx="5" fill="#94a3b8"/>
+    <text x="512" y="264" font-size="15" font-weight="700">6.58 m/s</text>
+    <text x="198" y="306" font-size="12" fill="#64748b">0</text>
+    <text x="350" y="306" font-size="12" fill="#64748b">3.3</text>
+    <text x="502" y="306" font-size="12" fill="#64748b">6.6 m/s</text>
+    <text x="58" y="340" font-size="13" fill="#526176">Pearson correlation: r = 0.992</text>
+
+    <rect x="612" y="100" width="556" height="264" rx="14" fill="#ffffff" stroke="#dbe3ee"/>
+    <text x="638" y="137" font-size="19" font-weight="700">Radar checkability</text>
+    <text x="638" y="162" font-size="13" fill="#526176">Forward, within-50 m vehicle observations</text>
+    <text x="638" y="230" font-size="48" font-weight="700" fill="#1d4ed8">22.7%</text>
+    <text x="638" y="258" font-size="14" fill="#526176">95% scene-bootstrap CI: 18.5%-27.2%</text>
+    <rect x="638" y="286" width="496" height="18" rx="9" fill="#e2e8f0"/>
+    <rect x="638" y="286" width="112.6" height="18" rx="9" fill="#2563eb"/>
+    <line x1="730" y1="295" x2="773" y2="295" stroke="#0f172a" stroke-width="3"/>
+    <line x1="730" y1="286" x2="730" y2="304" stroke="#0f172a" stroke-width="2"/>
+    <line x1="773" y1="286" x2="773" y2="304" stroke="#0f172a" stroke-width="2"/>
+    <circle cx="750.6" cy="295" r="5" fill="#1d4ed8" stroke="#ffffff" stroke-width="2"/>
+    <text x="638" y="332" font-size="12" fill="#64748b">0%</text>
+    <text x="872" y="332" font-size="12" fill="#64748b">50%</text>
+    <text x="1112" y="332" font-size="12" fill="#64748b">100%</text>
+
+    <rect x="32" y="384" width="556" height="264" rx="14" fill="#ffffff" stroke="#dbe3ee"/>
+    <text x="58" y="421" font-size="19" font-weight="700">Real-detector clean holdout</text>
+    <text x="58" y="446" font-size="13" fill="#526176">Radar-supported clean observations that alerted</text>
+    <text x="58" y="505" font-size="42" font-weight="700" fill="#c2410c">34.4%</text>
+    <text x="207" y="503" font-size="15" fill="#526176">11 / 32 observations</text>
+    <rect x="58" y="535" width="480" height="18" rx="9" fill="#e2e8f0"/>
+    <rect x="58" y="535" width="412.8" height="18" rx="9" fill="#ea580c"/>
+    <line x1="118" y1="523" x2="118" y2="565" stroke="#7c3aed" stroke-width="3" stroke-dasharray="6 4"/>
+    <text x="58" y="586" font-size="12" fill="#64748b">0%</text>
+    <text x="107" y="586" font-size="12" fill="#7c3aed">5% registered target</text>
+    <text x="504" y="586" font-size="12" fill="#64748b">40%</text>
+    <text x="58" y="621" font-size="13" fill="#526176">8 alarm episodes; 1.465 episodes per scene-minute</text>
+
+    <rect x="612" y="384" width="556" height="264" rx="14" fill="#ffffff" stroke="#dbe3ee"/>
+    <text x="638" y="421" font-size="19" font-weight="700">Point-removal pilot</text>
+    <text x="638" y="446" font-size="13" fill="#526176">Frozen-threshold intervention on selected holdout targets</text>
+    <text x="638" y="491" font-size="14">All selected targets</text>
+    <rect x="800" y="472" width="286" height="20" rx="10" fill="#e2e8f0"/>
+    <rect x="800" y="472" width="114.4" height="20" rx="10" fill="#2563eb"/>
+    <text x="1100" y="488" font-size="15" font-weight="700">2 / 5</text>
+    <text x="638" y="535" font-size="14">Radar-checkable subset</text>
+    <rect x="800" y="516" width="286" height="20" rx="10" fill="#e2e8f0"/>
+    <rect x="800" y="516" width="286" height="20" rx="10" fill="#0f766e"/>
+    <text x="1100" y="532" font-size="15" font-weight="700">2 / 2</text>
+    <text x="638" y="577" font-size="13" fill="#526176">12 / 17 scenes had no eligible target</text>
+    <text x="638" y="601" font-size="13" fill="#526176">Two checkable targets; interpret the conditional count in context.</text>
+
+    <text x="40" y="690" font-size="12" fill="#64748b">Results use distinct splits and protocols. See the linked reports for definitions, denominators, and uncertainty.</text>
+  </g>
+</svg>
