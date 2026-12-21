@@ -1,0 +1,14 @@
+numpy==1.23.5
+llvmlite==0.39.1
+numba==0.56.4
+torch==1.10.0+cu113
+torchvision==0.11.1+cu113
+tensorboardX==2.6.2.2
+easydict==1.10
+PyYAML==6.0.1
+scikit-image==0.19.3
+tqdm==4.66.5
+SharedArray==3.2.4
+cumm-cu113==0.2.9
+spconv-cu113==2.1.21
+gdown==5.2.0
